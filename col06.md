@@ -19,7 +19,7 @@ Includes: Vol.16 Shadows Beneath Sunlight, Vol.17 People of Spring and Autumn
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 204pp (combined) |
-| **Release** | Kindle/Paperback **2027-04-08** |
+| **Release** | Kindle/Paperback **2027-03-30** |
 | **ISBN** | PB 9791124751855 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 8.99 USD · Paperback 36.99 USD |
 | **Value** | K 25%↓ vs. individual volumes |

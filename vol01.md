@@ -38,7 +38,7 @@ This volume marks the first chapter in an ongoing archive of emotional time.
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 114pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release (Phase 1)** | Kindle **2026-11-15** · Paperback **2026-12-10** |
+| **Release** | Kindle **2026-11-15** · Paperback **2026-11-30** |
 | **ISBN** | Kindle 9791199339798 · PB 9791199339767 |
 | **Price** | Kindle 4.99 USD · Paperback 19.99 USD |
 | **Cover** | `en_cover_kpe_01.jpg` |

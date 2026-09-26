@@ -19,7 +19,7 @@ Includes: Vol.10 Beyond the Forest Railway, Vol.11 Those Who Pass Without Notice
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 300pp (combined) |
-| **Release** | Kindle/Paperback **2027-04-08** |
+| **Release** | Kindle/Paperback **2027-02-28** |
 | **ISBN** | PB 9791124751831 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 9.99 USD · Paperback 54.99 USD |
 | **Value** | K 44%↓ vs. individual volumes |

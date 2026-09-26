@@ -19,7 +19,7 @@ Includes: Vol.18 Where Immortals Once Played, Vol.19 Slow Sunlight and Shadows, 
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 298pp (combined) |
-| **Release** | Kindle/Paperback **2027-04-08** |
+| **Release** | Kindle/Paperback **2027-03-30** |
 | **ISBN** | PB 9791124751862 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 9.99 USD · Paperback 54.99 USD |
 | **Value** | K 44%↓ vs. individual volumes |

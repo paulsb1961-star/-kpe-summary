@@ -38,7 +38,7 @@ This volume continues the Secret Garden sequence — the same place, seen throug
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 114pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release (Phase 1)** | Kindle **2026-11-15** · Paperback **2026-12-10** |
+| **Release** | Kindle **2026-11-15** · Paperback **2026-11-30** |
 | **ISBN** | Kindle 9791199339781 · PB 9791199339750 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_02.jpg` |

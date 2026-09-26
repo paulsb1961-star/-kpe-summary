@@ -38,7 +38,7 @@ This volume listens where the echoes went, as the present plays before the past.
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 112pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release (Phase 4)** | Kindle **2027-05-09** · Paperback **2027-06-15** |
+| **Release** | Kindle **2027-04-15** · Paperback **2027-04-30** |
 | **ISBN** | Kindle 9791124751169 · PB 9791124751435 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_24.jpg` |
