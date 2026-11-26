@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.20
-### Reflections Beneath the Blue Sky
+### Reflections Under the Blue Sky
 **푸른 하늘 그림자**  ·  *A Photographic Meditation on the National Museum of Modern and Contemporary Art, Gwacheon*
 
 - **Location** National Museum of Modern and Contemporary Art (국립현대미술관) · 37.578833, 126.980428  ·  [Wikidata Q60823450](https://www.wikidata.org/wiki/Q60823450)

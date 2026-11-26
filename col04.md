@@ -12,7 +12,7 @@ The Korean Photo Essay Series (KPE Archive) is a long-form photographic archive 
 
 “This is not a guide to Korea. It is a way of feeling it.”
 
-Includes: Vol.10 Beyond the Forest Railway, Vol.11 Those Who Pass Without Notice, Vol.12 Steps Moving Slowly
+Includes: Vol.10 Beyond the Forested Railway, Vol.11 Those Who Pass Without Notice, Vol.12 Steps Moving Slowly
 
 ### Details
 | | |

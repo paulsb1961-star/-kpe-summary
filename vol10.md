@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.10
-### Beyond the Forest Railway
+### Beyond the Forested Railway
 **철길 숲속 저편에서**  ·  *A Photographic Meditation on Gongneung Stream, Seoul*
 
 - **Location** Gongneung Stream (공릉천) · 37.67427, 126.882476  ·  [Wikidata Q31179011](https://www.wikidata.org/wiki/Q31179011)

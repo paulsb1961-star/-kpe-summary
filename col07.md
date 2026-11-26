@@ -12,7 +12,7 @@ The Korean Photo Essay Series (KPE Archive) is a long-form photographic archive 
 
 “This is not a guide to Korea. It is a way of feeling it.”
 
-Includes: Vol.18 Where Immortals Once Played, Vol.19 Slow Sunlight and Shadows, Vol.20 Reflections Beneath the Blue Sky
+Includes: Vol.18 Where Immortals Once Played, Vol.19 Slow Sunlight and Shadows, Vol.20 Reflections Under the Blue Sky
 
 ### Details
 | | |

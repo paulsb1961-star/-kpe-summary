@@ -12,7 +12,7 @@ The Korean Photo Essay Series (KPE Archive) is a long-form photographic archive 
 
 “This is not a guide to Korea. It is a way of feeling it.”
 
-Includes: Vol.16 Shadows Beneath Sunlight, Vol.17 People of Spring and Autumn
+Includes: Vol.16 Shadows Beneath the Sunlight, Vol.17 People of Spring and Autumn
 
 ### Details
 | | |

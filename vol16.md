@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.16
-### Shadows Beneath Sunlight
+### Shadows Beneath the Sunlight
 **햇살 아래 그림자**  ·  *A Photographic Meditation on Changgyeonggung Palace, Seoul*
 
 - **Location** Changgyeonggung Palace (창경궁) · 37.578815, 126.99493  ·  [Wikidata Q482852](https://www.wikidata.org/wiki/Q482852)
