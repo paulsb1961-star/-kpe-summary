@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.16
-### Shadows Beneath the Sunlight
+### Shadows Beneath Sunlight
 **햇살 아래 그림자**  ·  *A Photographic Meditation on Changgyeonggung Palace, Seoul*
 
 - **Location** Changgyeonggung Palace (창경궁) · 37.578815, 126.99493  ·  [Wikidata Q482852](https://www.wikidata.org/wiki/Q482852)
@@ -38,7 +38,7 @@ This volume returns to the palaces, where spring sunlight casts its quiet shadow
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 110pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-03-15** · Paperback **2027-03-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-02-15** |
 | **ISBN** | Kindle 9791124751084 · PB 9791124751350 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_16.jpg` |

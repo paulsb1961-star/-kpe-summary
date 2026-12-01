@@ -38,7 +38,7 @@ This volume rises to a sky-high meadow, where time keeps coming and going on the
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 106pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-04-15** · Paperback **2027-04-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-02-15** |
 | **ISBN** | Kindle 9791124751183 · PB 9791124751459 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_26.jpg` |

@@ -19,7 +19,7 @@ Includes: Vol.07 Where Flowers Come and Go, Vol.08 The Living and the Dead, Vol.
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 304pp (combined) |
-| **Release** | Kindle/Paperback **2027-01-30** |
+| **Release** | Kindle **2026-12-30** · Paperback **2027-02-28** |
 | **ISBN** | PB 9791124751824 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 9.99 USD · Paperback 54.99 USD |
 | **Value** | K 44%↓ vs. individual volumes |

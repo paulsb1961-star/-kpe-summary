@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.10
-### Beyond the Forested Railway
+### Beyond the Forest Railway
 **철길 숲속 저편에서**  ·  *A Photographic Meditation on Gongneung Stream, Seoul*
 
 - **Location** Gongneung Stream (공릉천) · 37.67427, 126.882476  ·  [Wikidata Q31179011](https://www.wikidata.org/wiki/Q31179011)
@@ -38,7 +38,7 @@ This volume follows the water beyond the forested railway, where memory crosses 
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 112pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-02-15** · Paperback **2027-02-28** |
+| **Release** | Kindle **2026-12-15** · Paperback **2026-12-15** |
 | **ISBN** | Kindle 9791124751022 · PB 9791124751299 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_10.jpg` |

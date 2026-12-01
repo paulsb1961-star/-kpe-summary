@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.20
-### Reflections Under the Blue Sky
+### Reflections Beneath the Blue Sky
 **푸른 하늘 그림자**  ·  *A Photographic Meditation on the National Museum of Modern and Contemporary Art, Gwacheon*
 
 - **Location** National Museum of Modern and Contemporary Art (국립현대미술관) · 37.578833, 126.980428  ·  [Wikidata Q60823450](https://www.wikidata.org/wiki/Q60823450)
@@ -38,7 +38,7 @@ This volume pauses where architecture breathes with the mountain, beneath a refl
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 110pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-03-15** · Paperback **2027-03-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-02-15** |
 | **ISBN** | Kindle 9791124751121 · PB 9791124751398 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_20.jpg` |

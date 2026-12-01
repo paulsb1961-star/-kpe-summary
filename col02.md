@@ -19,7 +19,7 @@ Includes: Vol.04 Snow Falls on the Village, Vol.05 Hill of Snow Blossoms, Vol.06
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 292pp (combined) |
-| **Release** | Kindle/Paperback **2026-12-30** |
+| **Release** | Kindle **2026-12-30** · Paperback **2027-02-28** |
 | **ISBN** | PB 9791124751817 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 9.99 USD · Paperback 54.99 USD |
 | **Value** | K 44%↓ vs. individual volumes |

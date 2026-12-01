@@ -1,5 +1,5 @@
 ## Korean Photo Essay Series · Vol.03
-### Flowing Time: The Royal Palace
+### Flowing Time
 **흐르는 시간**  ·  *A Photographic Meditation on Gyeongbokgung Palace, Seoul*
 
 - **Location** Gyeongbokgung Palace (경복궁) · 37.579617, 126.977041  ·  [Wikidata Q482485](https://www.wikidata.org/wiki/Q482485)

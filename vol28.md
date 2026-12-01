@@ -38,7 +38,7 @@ This volume returns once more to Gijachon, where time is going again beneath the
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 110pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-05-15** · Paperback **2027-05-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-02-15** |
 | **ISBN** | Kindle 9791124751206 · PB 9791124751473 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_28.jpg` |

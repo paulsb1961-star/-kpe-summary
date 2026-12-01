@@ -38,7 +38,7 @@ This volume slows to a walking pace, where steps moving slowly bring the near an
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 106pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-02-15** · Paperback **2027-02-28** |
+| **Release** | Kindle **2026-12-15** · Paperback **2026-12-15** |
 | **ISBN** | Kindle 9791124751046 · PB 9791124751312 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_12.jpg` |

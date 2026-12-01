@@ -19,7 +19,7 @@ Includes: Vol.24 Where the Echoes Went, Vol.25 A Mother's Time on the Hill, Vol.
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages** | 292pp (combined) |
-| **Release** | Kindle/Paperback **2027-04-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-03-15** |
 | **ISBN** | PB 9791124751886 (Kindle: Amazon ASIN) |
 | **Price** | Kindle 9.99 USD · Paperback 54.99 USD |
 | **Value** | K 44%↓ vs. individual volumes |

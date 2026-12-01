@@ -10,12 +10,6 @@ A photo essay archive documenting emotional time across Korean cultural heritage
 - **Series (Amazon):** [KPE Archive](https://www.amazon.com/dp/B0H6MRWF3X)
 - **Also known as:** Korean Photo Essay Archive · KPE Archive · 한국 포토에세이 아카이브
 
-## Showcase & AI access
-
-- **Showcase (open layer):** [paulsb1961-star.github.io/kpe-showcase](https://paulsb1961-star.github.io/kpe-showcase/) — for each volume, the Prelude and one scene per episode: photograph, bilingual description, place, year, coordinates, mood tags and narration.
-- **MCP server (for AI assistants):** `https://kpe-archive.paulsb1961.workers.dev/mcp` — remote MCP (Streamable HTTP), no sign-in, read-only. Tools: `list_volumes`, `get_volume`, `search_scenes`. It serves the showcase layer only.
-- **llms.txt:** [paulsb1961-star.github.io/kpe-showcase/llms.txt](https://paulsb1961-star.github.io/kpe-showcase/llms.txt)
-
 Each entry below is a bibliographic summary (title, place, contents, ISBN, price). Place names link to their [Wikidata](https://www.wikidata.org) entities.
 
 ## Season I — 30 Photo Essays
@@ -24,24 +18,24 @@ Each entry below is a bibliographic summary (title, place, contents, ISBN, price
 |---|---|---|---|
 | 01 | Beyond the Palace: The Secret Garden | 궁궐 너머 후원 | [vol01.md](vol01.md) |
 | 02 | Rainfall in the Secret Garden | 비 내리는 후원 | [vol02.md](vol02.md) |
-| 03 | Flowing Time: The Royal Palace | 흐르는 시간 | [vol03.md](vol03.md) |
+| 03 | Flowing Time | 흐르는 시간 | [vol03.md](vol03.md) |
 | 04 | Snow Falls on the Village | 눈 내리는 마을 | [vol04.md](vol04.md) |
 | 05 | Hill of Snow Blossoms | 눈꽃 피는 언덕 | [vol05.md](vol05.md) |
 | 06 | Snow Path Beneath the Hill | 언덕 아래 눈길 | [vol06.md](vol06.md) |
 | 07 | Where Flowers Come and Go | 꽃이 오고 단풍 가던 | [vol07.md](vol07.md) |
 | 08 | The Living and the Dead | 산 자와 죽은 자 | [vol08.md](vol08.md) |
 | 09 | Memories of Those Who Left | 떠난 이들의 기억 | [vol09.md](vol09.md) |
-| 10 | Beyond the Forested Railway | 철길 숲속 저편에서 | [vol10.md](vol10.md) |
+| 10 | Beyond the Forest Railway | 철길 숲속 저편에서 | [vol10.md](vol10.md) |
 | 11 | Those Who Pass Without Notice | 무심히 오가는 이들 | [vol11.md](vol11.md) |
 | 12 | Steps Moving Slowly | 느린 걸음 오가던 | [vol12.md](vol12.md) |
 | 13 | Lanterns Beneath Spring Blossoms | 봄꽃 아래 연등 | [vol13.md](vol13.md) |
 | 14 | The Seat the Monk Left Behind | 선승이 비운 자리 | [vol14.md](vol14.md) |
 | 15 | Buddha Beyond the Wind Chime | 풍경 너머 마애불 | [vol15.md](vol15.md) |
-| 16 | Shadows Beneath the Sunlight | 햇살 아래 그림자 | [vol16.md](vol16.md) |
+| 16 | Shadows Beneath Sunlight | 햇살 아래 그림자 | [vol16.md](vol16.md) |
 | 17 | People of Spring and Autumn | 봄 가을 사람들 | [vol17.md](vol17.md) |
 | 18 | Where Immortals Once Played | 신선이 노닐던 곳 | [vol18.md](vol18.md) |
 | 19 | Slow Sunlight and Shadows | 느린 햇살 그림자 | [vol19.md](vol19.md) |
-| 20 | Reflections Under the Blue Sky | 푸른 하늘 그림자 | [vol20.md](vol20.md) |
+| 20 | Reflections Beneath the Blue Sky | 푸른 하늘 그림자 | [vol20.md](vol20.md) |
 | 21 | Bond of Mother and Child | 모자의 인연 | [vol21.md](vol21.md) |
 | 22 | Bond of Mother and Child II | 모자의 인연 II | [vol22.md](vol22.md) |
 | 23 | Flowing into Dots of Rain | 점이 되어 흐른다 | [vol23.md](vol23.md) |

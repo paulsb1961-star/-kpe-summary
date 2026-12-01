@@ -38,7 +38,7 @@ This volume climbs the valley to a mountain temple, where the slope itself breat
 |---|---|
 | **Publisher** | HongSahn Media (홍산미디어) |
 | **Pages / Format** | 114pp · 6×9in (152.4×228.6mm) / 프리미엄 컬러 |
-| **Release** | Kindle **2027-05-15** · Paperback **2027-05-30** |
+| **Release** | Kindle **2027-01-15** · Paperback **2027-02-15** |
 | **ISBN** | Kindle 9791124751213 · PB 9791124751480 |
 | **Price** | Kindle 5.99 USD · Paperback 21.99 USD |
 | **Cover** | `en_cover_kpe_29.jpg` |
